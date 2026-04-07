@@ -11,7 +11,7 @@ venv/
 .ipynb_checkpoints/
 *.ipynb
 
-# OS files
+# OS
 .DS_Store
 Thumbs.db
 
